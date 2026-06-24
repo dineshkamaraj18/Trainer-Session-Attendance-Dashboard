@@ -1,0 +1,17 @@
+.wrap {
+  width: 100%;
+}
+.tooltip {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  line-height: 1.8;
+  box-shadow: var(--shadow);
+}
+.tooltipLabel {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
